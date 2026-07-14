@@ -1,0 +1,67 @@
+/* Tailwind CSS v4 */
+@import "tailwindcss";
+
+/* 自定义主题 */
+@theme {
+  --color-cozy-cream: #FFF5E6;
+  --color-cozy-peach: #FFDAB9;
+  --color-cozy-warmBrown: #8B7355;
+  --color-cozy-softGreen: #A8C5A0;
+  --color-cozy-blush: #F4C2C2;
+  --color-cozy-gold: #D4A853;
+  --color-cozy-lavender: #C3B1E1;
+  --color-cozy-sky: #B8D4E3;
+}
+
+/* 全局重置与愈合风格变量 */
+:root {
+  --color-cream: #FFF5E6;
+  --color-peach: #FFDAB9;
+  --color-warm-brown: #8B7355;
+  --color-soft-green: #A8C5A0;
+  --color-blush: #F4C2C2;
+  --color-gold: #D4A853;
+  --color-lavender: #C3B1E1;
+  --color-sky: #B8D4E3;
+}
+
+/* 全局样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial,
+    sans-serif;
+  background-color: var(--color-cream);
+  color: #5D4E37;
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+  -webkit-text-size-adjust: 100%;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+input, textarea {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+/* 隐藏滚动条但保留滚动功能 */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
